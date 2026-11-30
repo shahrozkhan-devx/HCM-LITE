@@ -11,32 +11,24 @@ actions and records created inside the application.
 
 ------------------------------------------------------------------------
 
-## Demo Accounts
+## 🔐 Demo Accounts (Live Preview)
 
-Use these accounts to preview the application by role (if these accounts
-have been provisioned in the connected Supabase project):
+Use the following demo credentials to explore HCM Lite with different roles and permissions.
 
-  Role       Email                                   Password
-  ---------- --------------------------------------- ------------
-  Admin      `hackathonfinalhackathon@gmail.com`     `12345678`
-  HR         `shahrozkhanshahrozkhan389@gmail.com`   `12345678`
-  Employee   `sarmed@gmail.com`                      `12345678`
+| Role | Email | Password |
+|---|---|---|
+| 👑 Admin | [hackathonfinalhackathon@gmail.com](mailto:hackathonfinalhackathon@gmail.com) | `12345678` |
+| 👨‍💼 HR | [shahrozkhanshahrozkhan389@gmail.com](mailto:shahrozkhanshahrozkhan389@gmail.com) | `12345678` |
+| 👨‍💻 Employee | [sarmed@gmail.com](mailto:sarmed@gmail.com) | `12345678` |
 
-**Demo-only credentials:** These credentials are intended for a public
-demonstration. Do not use these accounts or passwords for real employee
-records, confidential information, or production use. Change or disable
-demo credentials before using the system with real data.
+### Demo Access
 
-### Role preview
+- **Admin:** Explore company setup, dashboards, user management, payroll finalization, audit logs, and AI features.
+- **HR:** Explore employee management, attendance, leave approvals, payroll drafts, and HR analytics.
+- **Employee:** Explore personal attendance, leave applications, dashboard, and payslips.
 
--   **Admin:** Company configuration, organization setup, user
-    administration, payroll finalization, dashboards, announcements,
-    audit log, and full-scope AI.
--   **HR:** Employee registration and management, attendance,
-    corrections, leave decisions, payroll drafts, HR analytics, and
-    announcements.
--   **Employee:** Personal dashboard, attendance, correction requests,
-    leave applications and balances, profile, payslips, and policy Q&A.
+> **Note:** These accounts are provided for demo and hackathon preview purposes only. Please do not use them for real company data.
+
 
 ------------------------------------------------------------------------
 
